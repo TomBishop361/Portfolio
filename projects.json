@@ -1,0 +1,34 @@
+{
+  "projects": [
+    {
+      "id": "platformer-demo",
+      "title": "Pixel Platformer Prototype",
+      "year": 2024,
+      "description": "A tight 2D platformer prototype with responsive controls and procedural chunks.",
+      "long_description": "Built in Unity over a weekend jam. Focused on movement feel (coyote time, variable jump) and fast enemy interactions.\n\nSystems: input buffering, procedural chunk spawner, basic enemy AI.",
+      "tags": ["C#", "Unity", "Gameplay"],
+      "image": "media/platformer-demo.png",
+      "images": ["media/platformer-demo-2.png", "media/platformer-demo-3.png"],
+      "credits": "Design & Code: You — Art: Free tileset",
+      "links": {
+        "play": "https://example.com/platformer-build",
+        "repo": "https://github.com/yourusername/platformer-demo",
+        "video": "https://youtube.com/watch?v=example"
+      }
+    },
+    {
+      "id": "ai-paths",
+      "title": "AI Pathing Tool",
+      "year": 2023,
+      "description": "Editor tool to visualize and optimize NPC navigation meshes and movement costs.",
+      "long_description": "Unreal Editor plugin to streamline visualization of navmesh density, costmaps, and path smoothing. Includes hotkeys to toggle debug layers and batch-export metrics.",
+      "tags": ["Tools", "C++", "Unreal"],
+      "image": "media/ai-paths.png",
+      "images": ["media/ai-paths-2.png"],
+      "credits": "You",
+      "links": {
+        "repo": "https://github.com/yourusername/ai-pathing-tool"
+      }
+    }
+  ]
+}

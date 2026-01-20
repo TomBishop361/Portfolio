@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Game Programmer Portfolio — Tom Bishop</title>
+  <link rel="stylesheet" href="styles.css" />
+  <meta name="description" content="Portfolio of a game programmer — gameplay systems, tools and demos." />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo">Tom Bishop — Game Programmer</h1>
+      <nav class="top-links">
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h2>Build systems, gameplay, and tools that players love</h2>
+      <p class="lead">I specialize in gameplay systems, tool development, and performance optimization for games.</p>
+      <div class="controls">
+        <input id="search" type="search" placeholder="Search projects (title, description)..." />
+        <div id="tag-filter" class="tags"></div>
+      </div>
+    </section>
+
+    <section id="projects" class="projects-grid" aria-live="polite"></section>
+
+    <template id="project-card">
+      <article class="card">
+        <div class="card-media">
+          <img class="card-image" alt="">
+        </div>
+        <div class="card-body">
+          <h3 class="card-title"></h3>
+          <p class="card-desc"></p>
+          <div class="card-meta">
+            <div class="card-tags"></div>
+            <div class="card-links"></div>
+          </div>
+        </div>
+      </article>
+    </template>
+
+    <section id="about" class="about">
+      <h2>About</h2>
+      <p>Short bio: what you work on, tech you use (C++, C#, Unity, Unreal, gameplay systems), and contact preference.</p>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:tjbgames451@gmail.com">tjbgames451@gmail.com</a> &nbsp; • &nbsp; GitHub: <a href="https://github.com/TomBishop361">TomBishop361</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© <span id="year"></span> Tom Bishop — Game Programmer</div>
+  </footer>
+
+  <script src="scripts.js"></script>
+</body>
+</html>

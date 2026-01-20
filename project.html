@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Project — Game Programmer Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <meta name="description" content="Project detail" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo"><a href="index.html" style="color:inherit;text-decoration:none;">Tom Bishop — Game Programmer</a></h1>
+      <nav class="top-links">
+        <a href="index.html#projects">Projects</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" id="project-root">
+    <!-- Rendered by project.js -->
+    <p id="loading" style="color:var(--muted)">Loading project…</p>
+
+    <template id="project-template">
+      <article class="project-detail">
+        <div class="project-hero">
+          <img id="project-main-image" src="" alt="" style="width:100%;border-radius:10px;max-height:520px;object-fit:cover;margin-bottom:16px">
+        </div>
+        <h2 id="project-title"></h2>
+        <p id="project-sub" style="color:var(--muted)"></p>
+        <div id="project-tags" class="tags" style="margin:12px 0"></div>
+        <div id="project-links" style="margin:8px 0"></div>
+        <div id="project-desc" style="margin-top:14px;color:var(--muted)"></div>
+        <div id="project-gallery" style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px"></div>
+        <div id="project-credits" style="margin-top:12px;color:var(--muted)"></div>
+        <p style="margin-top:20px"><a href="index.html">&larr; Back to projects</a></p>
+      </article>
+    </template>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© <span id="year"></span> Tom Bishop — Game Programmer</div>
+  </footer>
+
+  <script src="project.js"></script>
+</body>
+</html>
